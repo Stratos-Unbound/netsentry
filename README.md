@@ -12,5 +12,5 @@ Execute `python3 netsentry.py` to start the app
 ## Windows
 Download the latest release to your Downloads. Double click the file to execute it.
 
-Issues
+# Issues
 Please report any issues or suggestions by opening an issue
